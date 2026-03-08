@@ -1,0 +1,231 @@
+{
+  "teachers": [
+    {
+      "id": "t1",
+      "name": "Mr. Sharma",
+      "subject": "Math"
+    },
+    {
+      "id": "t2",
+      "name": "Mrs. Kapoor",
+      "subject": "Science"
+    },
+    {
+      "id": "t3",
+      "name": "Ms. Verma",
+      "subject": "History"
+    },
+    {
+      "id": "t4",
+      "name": "Mr. Singh",
+      "subject": "English"
+    },
+    {
+      "id": "t5",
+      "name": "Dr. Iyer",
+      "subject": "Physics"
+    },
+    {
+      "id": "t6",
+      "name": "Mr. SHARMA",
+      "subject": "MATH"
+    },
+    {
+      "id": "t7",
+      "name": "Shivang",
+      "subject": "CS"
+    },
+    {
+      "id": "t8",
+      "name": "Rajneesh",
+      "subject": "Maths"
+    },
+    {
+      "id": "t9",
+      "name": "Rohan",
+      "subject": "JS"
+    }
+  ],
+  "students": [
+    {
+      "id": "s1",
+      "name": "Aarav Sharma",
+      "grade": "10th",
+      "teacherId": "t1"
+    },
+    {
+      "id": "s2",
+      "name": "Vivaan Gupta",
+      "grade": "10th",
+      "teacherId": "t1"
+    },
+    {
+      "id": "s3",
+      "name": "Aditya Mishra",
+      "grade": "10th",
+      "teacherId": "t1"
+    },
+    {
+      "id": "s4",
+      "name": "Arjun Patel",
+      "grade": "10th",
+      "teacherId": "t1"
+    },
+    {
+      "id": "s5",
+      "name": "Krishna Yadav",
+      "grade": "10th",
+      "teacherId": "t1"
+    },
+    {
+      "id": "s6",
+      "name": "Rohan Agarwal",
+      "grade": "10th",
+      "teacherId": "t1"
+    },
+    {
+      "id": "s7",
+      "name": "Ananya Kapoor",
+      "grade": "11th",
+      "teacherId": "t2"
+    },
+    {
+      "id": "s8",
+      "name": "Diya Mehta",
+      "grade": "11th",
+      "teacherId": "t2"
+    },
+    {
+      "id": "s9",
+      "name": "Ishita Jain",
+      "grade": "11th",
+      "teacherId": "t2"
+    },
+    {
+      "id": "s10",
+      "name": "Sneha Bansal",
+      "grade": "11th",
+      "teacherId": "t2"
+    },
+    {
+      "id": "s11",
+      "name": "Neha Srivastava",
+      "grade": "11th",
+      "teacherId": "t2"
+    },
+    {
+      "id": "s12",
+      "name": "Priya Saxena",
+      "grade": "11th",
+      "teacherId": "t2"
+    },
+    {
+      "id": "s13",
+      "name": "Rahul Verma",
+      "grade": "12th",
+      "teacherId": "t3"
+    },
+    {
+      "id": "s14",
+      "name": "Siddharth Tiwari",
+      "grade": "12th",
+      "teacherId": "t3"
+    },
+    {
+      "id": "s15",
+      "name": "Kunal Choudhary",
+      "grade": "12th",
+      "teacherId": "t3"
+    },
+    {
+      "id": "s16",
+      "name": "Vikram Chauhan",
+      "grade": "12th",
+      "teacherId": "t3"
+    },
+    {
+      "id": "s17",
+      "name": "Manish Thakur",
+      "grade": "12th",
+      "teacherId": "t3"
+    },
+    {
+      "id": "s18",
+      "name": "Deepak Rathore",
+      "grade": "12th",
+      "teacherId": "t3"
+    },
+    {
+      "id": "s19",
+      "name": "Simran Singh",
+      "grade": "9th",
+      "teacherId": "t4"
+    },
+    {
+      "id": "s20",
+      "name": "Karan Singh",
+      "grade": "9th",
+      "teacherId": "t4"
+    },
+    {
+      "id": "s21",
+      "name": "Aman Khanna",
+      "grade": "9th",
+      "teacherId": "t4"
+    },
+    {
+      "id": "s22",
+      "name": "Nikhil Arora",
+      "grade": "9th",
+      "teacherId": "t4"
+    },
+    {
+      "id": "s23",
+      "name": "Ritika Malhotra",
+      "grade": "9th",
+      "teacherId": "t4"
+    },
+    {
+      "id": "s24",
+      "name": "Pooja Bhatia",
+      "grade": "9th",
+      "teacherId": "t4"
+    },
+    {
+      "id": "s25",
+      "name": "Riya Iyer",
+      "grade": "10th",
+      "teacherId": "t5"
+    },
+    {
+      "id": "s26",
+      "name": "Aryan Nair",
+      "grade": "10th",
+      "teacherId": "t5"
+    },
+    {
+      "id": "s27",
+      "name": "Tanvi Menon",
+      "grade": "10th",
+      "teacherId": "t5"
+    },
+    {
+      "id": "s28",
+      "name": "Harsh Venkatesh",
+      "grade": "10th",
+      "teacherId": "t5"
+    },
+    {
+      "id": "s29",
+      "name": "Akash Subramanian",
+      "grade": "10th",
+      "teacherId": "t5"
+    },
+    {
+      "id": "s30",
+      "name": "Dev Iyer",
+      "grade": "10th",
+      "teacherId": "t5"
+    }
+  ]
+}
